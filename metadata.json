@@ -1,0 +1,6 @@
+{
+  "name": "AngoloLab",
+  "description": "Laboratorio interattivo di geometria per esplorare, modificare e misurare gli angoli in tempo reale con il goniometro.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
